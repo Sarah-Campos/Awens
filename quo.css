@@ -1,0 +1,411 @@
+@media (max-width: 800px) {}
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Kurale", serif;
+}
+
+body {
+    background-color: #D4C3AA;
+    display: flex;
+    flex-direction: column;
+}
+
+
+#princpal {
+    width: 100%;
+    height: 80vh;
+    display: flex;
+    position: absolute;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+}
+
+#key{
+    font-size: 124%; 
+    font-family: "Kurale", serif;
+    font-weight: 599;
+    justify-content: space-between;
+    display: flex;
+    position: absolute;
+    align-items: center;
+    top: 24%;
+    left: 43%;
+
+    a{
+        text-decoration: none;
+        padding: 4% 4% 0% 2%;
+        color: black;
+    }
+
+}
+
+#alinsvg {
+    position: relative;
+    left: 15%;
+    top: 6%;
+}
+
+
+
+#Awen {
+    display: flex;
+    flex-wrap: wrap;
+    position: relative;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    h1 {
+        color: #823600;
+        font-family: "Kurale", serif;
+        font-size: 500%;
+    }
+
+}
+
+#inputsearch {
+
+    background-color: #343920;
+    border-radius: 50px;
+    width: 25%;
+
+}
+
+#search {
+    position: absolute;
+    top: 85%;
+    left: 60%;
+}
+
+#line {
+    position: absolute;
+    margin: 2% 0% 0 11%;
+    width: 78%;
+    height: 0px;
+    border: 1px solid #000000;
+
+}
+
+
+
+
+#section{
+    top: 45%;
+    left: 21%;
+    width: 60%;
+    height: 80vh;
+    display: flex;
+    position: absolute;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: #482200;
+    border-radius: 50px;
+
+    .svg{
+        width: 30vh;
+        height: 30vh;
+        background-color: #343920;
+        border-radius: 50%;
+        position: relative;
+        top: -100%;
+    }
+
+}
+
+
+
+#cadastro{
+    position: absolute;
+    top: 20%;
+    left: 18%;
+    width: 40%;
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+
+    p{
+        font-family: 'Kurale';
+        font-style: normal;
+        font-weight: 400;
+        font-size: 110%;
+        line-height: 43px;
+        color: #FFFFFF;
+    }
+
+    .input1{
+       width: 300%;
+    }
+
+}
+
+.form2{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+
+    p{
+        font-family: 'Kurale';
+        font-style: normal;
+        font-weight: 400;
+        font-size: 110%;
+        line-height: 43px;
+        color: #FFFFFF;
+    }
+
+    .input2{
+       width: 300%;
+    }
+
+}
+
+.form3{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+
+    p{
+        font-family: 'Kurale';
+        font-style: normal;
+        font-weight: 400;
+        font-size: 110%;
+        line-height: 43px;
+        color: #FFFFFF;
+    }
+
+    .input3{
+       width: 300%;
+    }
+
+}
+
+.form4{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+
+    p{
+        font-family: 'Kurale';
+        font-style: normal;
+        font-weight: 400;
+        font-size: 110%;
+        line-height: 43px;
+        color: #FFFFFF;
+    }
+
+    .input4{
+       width: 300%;
+    }
+
+}
+
+.form5{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+
+    p{
+        font-family: 'Kurale';
+        font-style: normal;
+        font-weight: 400;
+        font-size: 110%;
+        line-height: 43px;
+        color: #FFFFFF;
+    }
+
+    .input6{
+       width: 300%;
+    }
+
+}
+
+.form6{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+
+    p{
+        font-family: 'Kurale';
+        font-style: normal;
+        font-weight: 400;
+        font-size: 110%;
+        line-height: 43px;
+        color: #FFFFFF;
+    }
+
+    .input6{
+       width: 300%;
+    }
+
+}
+
+
+
+#footer {
+    top: 200%;
+    width: 100%;
+    height: 30vh;
+    display: flex;
+    position: absolute;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: #482200;
+
+    h1{
+       position: absolute;
+       font-family: 'Kurale';
+       font-style: normal;
+       font-weight: 400;
+       font-size: 200%;
+       line-height: 95px;
+       left: 2%;
+       top: 66%;
+       color: #D4C3AA;
+    }
+
+    h2{
+        position: absolute;
+        font-family: 'KyivType Sans';
+        font-style: normal;
+        font-weight: 200;
+        font-size: 150%;
+        line-height: 43px;
+        left: 41%;
+        color: #FFFFFF;
+
+
+
+    }
+
+    h3{
+       position: absolute;
+       font-family: 'Kurale';
+       font-style: normal;
+       font-weight: 400;
+       font-size: 130%;
+       line-height: 95px;
+       left: 15%;
+       top: 10%;
+       color: #D4C3AA;
+
+    }
+
+   .a2{
+        display: flex;
+        flex-direction: column;
+        text-decoration: none;
+        position: absolute; 
+        font-family: 'Kurale';   
+        font-style: normal;
+        font-weight: 400;
+        font-size: 100%;
+        line-height: 95px;
+        left: 15%;
+        top: 20%;
+        color: #D4C3AA;
+
+    }
+
+    .a3{
+        display: flex;
+        flex-direction: column;
+        text-decoration: none;
+        position: absolute; 
+        font-family: 'Kurale';   
+        font-style: normal;
+        font-weight: 400;
+        font-size: 100%;
+        line-height: 95px;
+        left: 15%;
+        top: 29%;
+        color: #D4C3AA;
+
+    }
+
+    h4{
+        position: absolute;
+        font-family: 'Kurale';
+        font-style: normal;
+        font-weight: 400;
+        font-size: 130%;
+        line-height: 95px;
+        left: 60%;
+        top: 10%;
+        color: #D4C3AA;
+    }
+
+    .a4{
+        display: flex;
+        flex-direction: column;
+        text-decoration: none;
+        position: absolute; 
+        font-family: 'Kurale';   
+        font-style: normal;
+        font-weight: 400;
+        font-size: 100%;
+        line-height: 95px;
+        left: 60%;
+        top: 20%;
+        color: #D4C3AA;
+
+    }
+
+    .a5{
+        display: flex;
+        flex-direction: column;
+        text-decoration: none;
+        position: absolute; 
+        font-family: 'Kurale';   
+        font-style: normal;
+        font-weight: 400;
+        font-size: 100%;
+        line-height: 95px;
+        left: 60%;
+        top: 28%;
+        color: #D4C3AA;
+
+    }
+
+    .a6{
+        display: flex;
+        flex-direction: column;
+        text-decoration: none;
+        position: absolute; 
+        font-family: 'Kurale';   
+        font-style: normal;
+        font-weight: 400;
+        font-size: 100%;
+        line-height: 95px;
+        left: 60%;
+        top: 36%;
+        color: #D4C3AA;
+
+    }
+
+}
+
+#footersvg{
+    align-items: center;
+    justify-content: space-between;
+    position: absolute;
+    top: 77%;
+    left: 45%;
+
+}

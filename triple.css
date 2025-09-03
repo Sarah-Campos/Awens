@@ -1,0 +1,841 @@
+@media (max-width: 800px) {}
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Kurale", serif;
+}
+
+body {
+    background-color: #D4C3AA;
+    display: flex;
+    flex-direction: column;
+}
+
+
+#princpal {
+    width: 100%;
+    height: 80vh;
+    display: flex;
+    position: absolute;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+}
+
+#key{
+    font-size: 124%; 
+    font-family: "Kurale", serif;
+    font-weight: 599;
+    justify-content: space-between;
+
+}
+
+#alinsvg {
+    position: relative;
+    left: 15%;
+    top: 6%;
+}
+
+
+
+#Awen {
+    display: flex;
+    flex-wrap: wrap;
+    position: relative;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    h1 {
+        color: #823600;
+        font-family: "Kurale", serif;
+        font-size: 500%;
+    }
+
+}
+
+#inputsearch {
+
+    background-color: #343920;
+    border-radius: 50px;
+    width: 25%;
+
+}
+
+#search {
+    position: absolute;
+    top: 85%;
+    left: 60%;
+}
+
+#line {
+    position: absolute;
+    margin: 2% 0% 0 11%;
+    width: 78%;
+    height: 0px;
+    border: 1px solid #000000;
+
+}
+
+    
+.a1{
+    text-decoration: none;
+    padding: 2% 1% 0% 0%;
+    color: black;
+   
+}
+
+.bannerhome{
+    display: flex;
+    position: absolute;
+    top: 43%;
+    width: 100%;
+    height: 65vh;
+    background-color: #7f837b;
+}
+
+#bannerhome{
+    display: flex;
+    position: absolute;
+    top: 43%;
+    left: 18%;
+    height: 65vh;
+
+    img{
+        width: 170vh;
+    }
+
+}
+
+#section{
+    width: 100%;
+    height: 80vh;
+    display: flex;
+    position: absolute;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+
+    h1 {
+        font-size: 500%;
+        top: 70%;
+        left: 58%;
+        position: absolute;
+        font-family: 'Kumar One';
+        font-style: normal;
+        font-weight: 700;
+        line-height: 356%;
+        color: #202A39;
+     }
+
+}
+
+#nav {
+    width: 100%;
+    height: 80vh;
+    display: flex;
+    position: absolute;
+    align-items: center;
+    justify-content: center;
+
+
+
+
+    .sb1 {
+        display: flex;
+        position: absolute;
+        flex-direction: column;
+        align-items: baseline;
+        justify-content: space-between;
+        top: 150%;
+        left: 17%; /*de 17 em 17 de espaço entre as img */
+
+        img {
+           
+            height: 40%;
+        }
+
+        h3 {
+            font-family: 'Kurale';
+            font-size: 24px;
+            color: #3D0606;
+            margin-top: 10px;
+        }
+
+        p {
+            font-family: 'Kurale';
+            font-size: 16px;
+            color: #3D0606;
+            text-align: center;
+            margin-top: 1%;
+        }
+
+        a {
+            text-align: center;
+            height: 100%;
+            width: 13%;
+            border-radius: 50px;
+            background-color: #3D0606;
+            text-decoration: none;
+            color: #D4C3AA;
+            font-weight: bold;
+            margin-top: 10px;
+            
+        }
+        
+    }
+
+    .sb2 {
+
+        display: flex;
+        position: absolute;
+        flex-direction: column;
+        align-items: baseline;
+        top: 150%;
+        left: 34%;
+        
+
+        img {
+           
+            height: auto;
+        }
+
+        h3 {
+            font-family: 'Kurale';
+            font-size: 24px;
+            color: #3D0606;
+            margin-top: 10px;
+        }
+
+        p {
+            font-family: 'Kurale';
+            font-size: 16px;
+            color: #3D0606;
+            text-align: center;
+            margin-top: 1%;
+        }
+
+        a {
+            text-align: center;
+            height: 100%;
+            width: 13%;
+            border-radius: 50px;
+            background-color: #3D0606;
+            text-decoration: none;
+            color: #D4C3AA;
+            font-weight: bold;
+            margin-top: 10px;
+            
+        }
+
+    }
+
+    .sb3 {
+
+        display: flex;
+        position: absolute;
+        flex-direction: column;
+        align-items: baseline;
+        top: 150%;
+        left: 51%;
+        
+
+        img {
+           
+            height: auto;
+        }
+
+        h3 {
+            font-family: 'Kurale';
+            font-size: 24px;
+            color: #3D0606;
+            margin-top: 10px;
+        }
+
+        p {
+            font-family: 'Kurale';
+            font-size: 16px;
+            color: #3D0606;
+            text-align: center;
+            margin-top: 1%;
+        }
+
+        a {
+            text-align: center;
+            height: 100%;
+            width: 13%;
+            border-radius: 50px;
+            background-color: #3D0606;
+            text-decoration: none;
+            color: #D4C3AA;
+            font-weight: bold;
+            margin-top: 10px;
+            
+        }
+
+    }
+
+    .sb4 {
+
+        display: flex;
+        position: absolute;
+        flex-direction: column;
+        align-items: baseline;
+        top: 150%;
+        left: 68%;
+        
+
+        img {
+           
+            height: auto;
+        }
+
+        h3 {
+            font-family: 'Kurale';
+            font-size: 24px;
+            color: #3D0606;
+            margin-top: 10px;
+        }
+
+        p {
+            font-family: 'Kurale';
+            font-size: 16px;
+            color: #3D0606;
+            text-align: center;
+            margin-top: 1%;
+        }
+
+        a {
+            text-align: center;
+            height: 100%;
+            width: 13%;
+            border-radius: 50px;
+            background-color: #3D0606;
+            text-decoration: none;
+            color: #D4C3AA;
+            font-weight: bold;
+            margin-top: 10px;
+            
+        }
+
+    }
+
+    .sb5 {
+
+        display: flex;
+        position: absolute;
+        flex-direction: column;
+        align-items: baseline;
+        top: 250%;
+        left: 17%;
+        
+
+        img {
+           
+            height: auto;
+        }
+
+        h3 {
+            font-family: 'Kurale';
+            font-size: 24px;
+            color: #3D0606;
+            margin-top: 10px;
+        }
+
+        p {
+            font-family: 'Kurale';
+            font-size: 16px;
+            color: #3D0606;
+            text-align: center;
+            margin-top: 1%;
+        }
+
+        a {
+            text-align: center;
+            height: 100%;
+            width: 13%;
+            border-radius: 50px;
+            background-color: #3D0606;
+            text-decoration: none;
+            color: #D4C3AA;
+            font-weight: bold;
+            margin-top: 10px;
+            
+        }
+
+    }
+
+    .sb6 {
+
+        display: flex;
+        position: absolute;
+        flex-direction: column;
+        align-items: baseline;
+        top: 250%;
+        left: 34%;
+        
+
+        img {
+           
+            height: auto;
+        }
+
+        h3 {
+            font-family: 'Kurale';
+            font-size: 24px;
+            color: #3D0606;
+            margin-top: 10px;
+        }
+
+        p {
+            font-family: 'Kurale';
+            font-size: 16px;
+            color: #3D0606;
+            text-align: center;
+            margin-top: 1%;
+        }
+
+        a {
+            text-align: center;
+            height: 100%;
+            width: 13%;
+            border-radius: 50px;
+            background-color: #3D0606;
+            text-decoration: none;
+            color: #D4C3AA;
+            font-weight: bold;
+            margin-top: 10px;
+            
+        }
+
+    }
+
+    .sb7 {
+
+        display: flex;
+        position: absolute;
+        flex-direction: column;
+        align-items: baseline;
+        top: 250%;
+        left: 51%;
+        
+
+        img {
+           
+            height: auto;
+        }
+
+        h3 {
+            font-family: 'Kurale';
+            font-size: 24px;
+            color: #3D0606;
+            margin-top: 10px;
+        }
+
+        p {
+            font-family: 'Kurale';
+            font-size: 16px;
+            color: #3D0606;
+            text-align: center;
+            margin-top: 1%;
+        }
+
+        a {
+            text-align: center;
+            height: 100%;
+            width: 13%;
+            border-radius: 50px;
+            background-color: #3D0606;
+            text-decoration: none;
+            color: #D4C3AA;
+            font-weight: bold;
+            margin-top: 10px;
+            
+        }
+
+    }
+
+
+    .sb8 {
+
+        display: flex;
+        position: absolute;
+        flex-direction: column;
+        align-items: baseline;
+        top: 250%;
+        left: 68%;
+        
+
+        img {
+           
+            height: auto;
+        }
+
+        h3 {
+            font-family: 'Kurale';
+            font-size: 24px;
+            color: #3D0606;
+            margin-top: 10px;
+        }
+
+        p {
+            font-family: 'Kurale';
+            font-size: 16px;
+            color: #3D0606;
+            text-align: center;
+            margin-top: 1%;
+        }
+
+        a {
+            text-align: center;
+            height: 100%;
+            width: 13%;
+            border-radius: 50px;
+            background-color: #3D0606;
+            text-decoration: none;
+            color: #D4C3AA;
+            font-weight: bold;
+            margin-top: 10px;
+            
+        }
+
+    }
+
+    .sb9 {
+
+        display: flex;
+        position: absolute;
+        flex-direction: column;
+        align-items: baseline;
+        top: 350%;
+        left: 17%;
+        
+
+        img {
+           
+            height: auto;
+        }
+
+        h3 {
+            font-family: 'Kurale';
+            font-size: 24px;
+            color: #3D0606;
+            margin-top: 10px;
+        }
+
+        p {
+            font-family: 'Kurale';
+            font-size: 16px;
+            color: #3D0606;
+            text-align: center;
+            margin-top: 1%;
+        }
+
+        a {
+            text-align: center;
+            height: 100%;
+            width: 13%;
+            border-radius: 50px;
+            background-color: #3D0606;
+            text-decoration: none;
+            color: #D4C3AA;
+            font-weight: bold;
+            margin-top: 10px;
+            
+        }
+
+    }
+
+    .sb10 {
+
+        display: flex;
+        position: absolute;
+        flex-direction: column;
+        align-items: baseline;
+        top: 350%;
+        left: 34%;
+        
+
+        img {
+           
+            height: auto;
+        }
+
+        h3 {
+            font-family: 'Kurale';
+            font-size: 24px;
+            color: #3D0606;
+            margin-top: 10px;
+        }
+
+        p {
+            font-family: 'Kurale';
+            font-size: 16px;
+            color: #3D0606;
+            text-align: center;
+            margin-top: 1%;
+        }
+
+        a {
+            text-align: center;
+            height: 100%;
+            width: 13%;
+            border-radius: 50px;
+            background-color: #3D0606;
+            text-decoration: none;
+            color: #D4C3AA;
+            font-weight: bold;
+            margin-top: 10px;
+            
+        }
+
+    }
+
+    .sb11 {
+
+        display: flex;
+        position: absolute;
+        flex-direction: column;
+        align-items: baseline;
+        top: 350%;
+        left: 51%;
+        
+
+        img {
+           
+            height: auto;
+        }
+
+        h3 {
+            font-family: 'Kurale';
+            font-size: 24px;
+            color: #3D0606;
+            margin-top: 10px;
+        }
+
+        p {
+            font-family: 'Kurale';
+            font-size: 16px;
+            color: #3D0606;
+            text-align: center;
+            margin-top: 1%;
+        }
+
+        a {
+            text-align: center;
+            height: 100%;
+            width: 13%;
+            border-radius: 50px;
+            background-color: #3D0606;
+            text-decoration: none;
+            color: #D4C3AA;
+            font-weight: bold;
+            margin-top: 10px;
+            
+        }
+
+    }
+
+    .sb12 {
+
+        display: flex;
+        position: absolute;
+        flex-direction: column;
+        align-items: baseline;
+        top: 350%;
+        left: 68%;
+        
+
+        img {
+           
+            height: auto;
+        }
+
+        h3 {
+            font-family: 'Kurale';
+            font-size: 24px;
+            color: #3D0606;
+            margin-top: 10px;
+        }
+
+        p {
+            font-family: 'Kurale';
+            font-size: 16px;
+            color: #3D0606;
+            text-align: center;
+            margin-top: 1%;
+        }
+
+        a {
+            text-align: center;
+            height: 100%;
+            width: 13%;
+            border-radius: 50px;
+            background-color: #3D0606;
+            text-decoration: none;
+            color: #D4C3AA;
+            font-weight: bold;
+            margin-top: 10px;
+            
+        }
+
+    }
+
+}
+
+#footer {
+    top: 350%;
+    width: 100%;
+    height: 30vh;
+    display: flex;
+    position: absolute;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: #482200;
+
+    h1{
+       position: absolute;
+       font-family: 'Kurale';
+       font-style: normal;
+       font-weight: 400;
+       font-size: 200%;
+       line-height: 95px;
+       left: 2%;
+       top: 66%;
+       color: #D4C3AA;
+    }
+
+    h2{
+        position: absolute;
+        font-family: 'KyivType Sans';
+        font-style: normal;
+        font-weight: 200;
+        font-size: 150%;
+        line-height: 43px;
+        left: 41%;
+        color: #FFFFFF;
+
+
+
+    }
+
+    h3{
+       position: absolute;
+       font-family: 'Kurale';
+       font-style: normal;
+       font-weight: 400;
+       font-size: 130%;
+       line-height: 95px;
+       left: 15%;
+       top: 10%;
+       color: #D4C3AA;
+
+    }
+
+   .a2{
+        display: flex;
+        flex-direction: column;
+        text-decoration: none;
+        position: absolute; 
+        font-family: 'Kurale';   
+        font-style: normal;
+        font-weight: 400;
+        font-size: 100%;
+        line-height: 95px;
+        left: 15%;
+        top: 20%;
+        color: #D4C3AA;
+
+    }
+
+    .a3{
+        display: flex;
+        flex-direction: column;
+        text-decoration: none;
+        position: absolute; 
+        font-family: 'Kurale';   
+        font-style: normal;
+        font-weight: 400;
+        font-size: 100%;
+        line-height: 95px;
+        left: 15%;
+        top: 29%;
+        color: #D4C3AA;
+
+    }
+
+    h4{
+        position: absolute;
+        font-family: 'Kurale';
+        font-style: normal;
+        font-weight: 400;
+        font-size: 130%;
+        line-height: 95px;
+        left: 60%;
+        top: 10%;
+        color: #D4C3AA;
+    }
+
+    .a4{
+        display: flex;
+        flex-direction: column;
+        text-decoration: none;
+        position: absolute; 
+        font-family: 'Kurale';   
+        font-style: normal;
+        font-weight: 400;
+        font-size: 100%;
+        line-height: 95px;
+        left: 60%;
+        top: 20%;
+        color: #D4C3AA;
+
+    }
+
+    .a5{
+        display: flex;
+        flex-direction: column;
+        text-decoration: none;
+        position: absolute; 
+        font-family: 'Kurale';   
+        font-style: normal;
+        font-weight: 400;
+        font-size: 100%;
+        line-height: 95px;
+        left: 60%;
+        top: 28%;
+        color: #D4C3AA;
+
+    }
+
+    .a6{
+        display: flex;
+        flex-direction: column;
+        text-decoration: none;
+        position: absolute; 
+        font-family: 'Kurale';   
+        font-style: normal;
+        font-weight: 400;
+        font-size: 100%;
+        line-height: 95px;
+        left: 60%;
+        top: 36%;
+        color: #D4C3AA;
+
+    }
+
+}
+
+#footersvg{
+    align-items: center;
+    justify-content: space-between;
+    position: absolute;
+    top: 77%;
+    left: 45%;
+}
